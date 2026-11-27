@@ -1,0 +1,290 @@
+{
+  "name": "zovo-vue-nuxt-config-viewer",
+  "displayName": "Vue & Nuxt Config Inspector",
+  "description": "Inspect Nuxt, Vite and Vue config files offline in VS Code: modules, Nitro route rules, runtimeConfig secrets, SSR settings and security hygiene.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/zovo-vue-nuxt-config-viewer"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/zovo-vue-nuxt-config-viewer/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/zovo-vue-nuxt-config-viewer#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "vue",
+    "nuxt",
+    "vite",
+    "pinia",
+    "nitro",
+    "config",
+    "runtimeConfig",
+    "security",
+    "offline"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onUri",
+    "onCustomEditor:zovo-vuenuxt.viewer"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-vuenuxt.viewer",
+        "displayName": "Vue & Nuxt Config Inspector",
+        "selector": [
+          { "filenamePattern": "nuxt.config.ts" },
+          { "filenamePattern": "nuxt.config.js" },
+          { "filenamePattern": "nuxt.config.mjs" },
+          { "filenamePattern": "vue.config.js" },
+          { "filenamePattern": "vue.config.ts" },
+          { "filenamePattern": "vite.config.ts" },
+          { "filenamePattern": "vite.config.js" },
+          { "filenamePattern": "vite.config.mjs" }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoVueNuxt.openWith",
+        "title": "Open in Vue & Nuxt Config Inspector",
+        "category": "Vue & Nuxt Config Inspector",
+        "icon": "$(settings-gear)"
+      },
+      {
+        "command": "zovoVueNuxt.openSample",
+        "title": "Open the Sample Nuxt Config",
+        "category": "Vue & Nuxt Config Inspector"
+      },
+      {
+        "command": "zovoVueNuxt.openWalkthrough",
+        "title": "Get Started",
+        "category": "Vue & Nuxt Config Inspector"
+      },
+      {
+        "command": "zovoVueNuxt.moreViewers",
+        "title": "More free tools by Zovo",
+        "category": "Vue & Nuxt Config Inspector"
+      },
+      {
+        "command": "zovoVueNuxt.supportDeveloper",
+        "title": "Support the developer",
+        "category": "Vue & Nuxt Config Inspector"
+      },
+      {
+        "command": "zovoVueNuxt.auditVueNuxtConfig",
+        "title": "Audit Vue and Nuxt config (Pro, 1 free try)",
+        "category": "Vue & Nuxt Config Inspector"
+      },
+      {
+        "command": "zovoVueNuxt.diffVueNuxtConfig",
+        "title": "Compare two Vue/Nuxt configs (Pro, 1 free try)",
+        "category": "Vue & Nuxt Config Inspector"
+      },
+      {
+        "command": "zovoVueNuxt.exportVueNuxtInventory",
+        "title": "Export Vue/Nuxt config report (Pro, 1 free try)",
+        "category": "Vue & Nuxt Config Inspector"
+      },
+      {
+        "command": "zovoVueNuxt.zovoPro.auditVueNuxtConfig",
+        "title": "Zovo Pro: Audit Vue and Nuxt config"
+      },
+      {
+        "command": "zovoVueNuxt.zovoPro.diffVueNuxtConfig",
+        "title": "Zovo Pro: Compare two Vue/Nuxt configs"
+      },
+      {
+        "command": "zovoVueNuxt.zovoPro.exportVueNuxtInventory",
+        "title": "Zovo Pro: Export Vue/Nuxt config report"
+      },
+      {
+        "command": "zovoVueNuxt.zovoTitle.auditVueNuxtConfig",
+        "title": "Zovo Pro: Audit Vue and Nuxt config"
+      },
+      {
+        "command": "zovoVueNuxt.zovoTitle.diffVueNuxtConfig",
+        "title": "Zovo Pro: Compare two Vue/Nuxt configs"
+      },
+      {
+        "command": "zovoVueNuxt.zovoTitle.exportVueNuxtInventory",
+        "title": "Zovo Pro: Export Vue/Nuxt config report"
+      },
+      {
+        "command": "zovoVueNuxt.getPro",
+        "title": "Get Zovo Pro (USD 19 once, all Zovo extensions)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoVueNuxt.payWithPayPal",
+        "title": "Pay for Zovo Pro with PayPal (USD 19, team of 5 USD 59)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoVueNuxt.unlockWithSponsors",
+        "title": "I already paid: activate with GitHub Sponsors",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoVueNuxt.enterLicenseKey",
+        "title": "Enter Zovo Pro license key",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoVueNuxt.removeLicense",
+        "title": "Remove Zovo Pro from this editor",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoVueNuxt.payByCard",
+        "title": "Pay for Zovo Pro by card (USD 19)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoVueNuxt.enterKey",
+        "title": "Enter a key",
+        "category": "Zovo Pro"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "zovoVueNuxt.zovoTitle.auditVueNuxtConfig",
+          "when": "activeCustomEditorId == 'zovo-vuenuxt.viewer' && config.zovoVueNuxt.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoVueNuxt.zovoTitle.diffVueNuxtConfig",
+          "when": "activeCustomEditorId == 'zovo-vuenuxt.viewer' && config.zovoVueNuxt.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoVueNuxt.zovoTitle.exportVueNuxtInventory",
+          "when": "activeCustomEditorId == 'zovo-vuenuxt.viewer' && config.zovoVueNuxt.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zovoVueNuxt.openWith",
+          "when": "resourceFilename =~ /^(nuxt|vue|vite)\\.config\\.(ts|js|mjs)$/i && !explorerResourceIsFolder",
+          "group": "navigation@9"
+        },
+        {
+          "command": "zovoVueNuxt.zovoPro.auditVueNuxtConfig",
+          "when": "resourceFilename =~ /^(nuxt|vue|vite)\\.config\\.(ts|js|mjs)$/i && !explorerResourceIsFolder && config.zovoVueNuxt.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoVueNuxt.zovoPro.diffVueNuxtConfig",
+          "when": "resourceFilename =~ /^(nuxt|vue|vite)\\.config\\.(ts|js|mjs)$/i && !explorerResourceIsFolder && config.zovoVueNuxt.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoVueNuxt.zovoPro.exportVueNuxtInventory",
+          "when": "resourceFilename =~ /^(nuxt|vue|vite)\\.config\\.(ts|js|mjs)$/i && !explorerResourceIsFolder && config.zovoVueNuxt.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "commandPalette": [
+        { "command": "zovoVueNuxt.auditVueNuxtConfig", "when": "config.zovoVueNuxt.showProTools" },
+        { "command": "zovoVueNuxt.diffVueNuxtConfig", "when": "config.zovoVueNuxt.showProTools" },
+        { "command": "zovoVueNuxt.exportVueNuxtInventory", "when": "config.zovoVueNuxt.showProTools" },
+        { "command": "zovoVueNuxt.zovoPro.auditVueNuxtConfig", "when": "false" },
+        { "command": "zovoVueNuxt.zovoPro.diffVueNuxtConfig", "when": "false" },
+        { "command": "zovoVueNuxt.zovoPro.exportVueNuxtInventory", "when": "false" },
+        { "command": "zovoVueNuxt.zovoTitle.auditVueNuxtConfig", "when": "false" },
+        { "command": "zovoVueNuxt.zovoTitle.diffVueNuxtConfig", "when": "false" },
+        { "command": "zovoVueNuxt.zovoTitle.exportVueNuxtInventory", "when": "false" }
+      ]
+    },
+    "configuration": {
+      "title": "Vue & Nuxt Config Inspector",
+      "properties": {
+        "zovoVueNuxt.maxFileMB": {
+          "type": "number",
+          "default": 16,
+          "minimum": 1,
+          "maximum": 128,
+          "description": "Vue, Nuxt and Vite config files up to this size open in Vue & Nuxt Config Inspector."
+        },
+        "zovoVueNuxt.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Parsed modules, route rules, runtimeConfig keys and findings shown on one page."
+        },
+        "zovoVueNuxt.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (config audit, config diff and inventory export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoVueNuxt.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 Vue or Nuxt config files open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoVueNuxt.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.vuenuxt.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoVueNuxt.start",
+        "title": "Get started with Vue & Nuxt Config Inspector",
+        "description": "Inspect Nuxt, Vite and Vue config files offline in VS Code.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open a Vue or Nuxt config",
+            "description": "Click any nuxt.config.ts, vite.config.ts or vue.config.js file in the Explorer, or run Open in Vue & Nuxt Config Inspector.\n[Open the sample Nuxt config](command:zovoVueNuxt.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "A Nuxt config file open in the viewer showing modules, Nitro route rules, runtimeConfig keys and security hygiene findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoVueNuxt.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}
